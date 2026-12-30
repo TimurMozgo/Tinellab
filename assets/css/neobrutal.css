@@ -107,15 +107,17 @@ button,input,textarea{font-family:inherit}
 .card-body p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
 .card-action{top:48px;right:17px;width:32px;height:32px;background:var(--gold);color:var(--bg);border:2px solid var(--bg);border-radius:0;box-shadow:3px 3px 0 var(--text)}
 .show-all-templates{background:var(--text);color:var(--bg);margin-top:40px;min-height:54px}
-.launch-section{background:var(--pink);color:var(--bg)}
-.launch-section .eyebrow{background:var(--bg);border-color:var(--bg);color:var(--pink);box-shadow:4px 4px 0 var(--text)}
-.launch-section h2 span{color:var(--bg)}
-.launch-section .story-copy,.launch-process p,.launch-process .launch-footnote{color:#2a1020}
-.launch-process article{border-top:2px solid #0b0b0d66;padding:25px 0}
-.launch-process .row-index,.direct-contact{color:var(--bg)}
-.direct-contact{font-weight:700;border-bottom:2px solid var(--bg);padding-bottom:6px}
-.launch-section .contact-spark{color:var(--bg)}
-.launch-actions .button{box-shadow:6px 6px 0 var(--bg)}
+/* Quiet closing section: neon stays in the accents. */
+.launch-section{background:#121216;color:var(--text);border-top:2px solid var(--line)}
+.launch-section .eyebrow{background:var(--bg);border-color:#803550;color:#f69abb;box-shadow:4px 4px 0 #422333}
+.launch-section h2 span{color:var(--text);text-decoration:underline;text-decoration-color:#a44b70;text-decoration-thickness:3px;text-underline-offset:10px}
+.launch-section .story-copy,.launch-process p,.launch-process .launch-footnote{color:var(--muted)}
+.launch-process article{border-top:1px solid var(--line);padding:25px 0}
+.launch-process .row-index{color:#f69abb}
+.direct-contact{color:var(--text);font-weight:700;border-bottom:1px solid #a44b70;padding-bottom:6px}
+.direct-contact:hover{color:#f69abb}
+.launch-section .contact-spark{color:#c56b92}
+.launch-actions .button{box-shadow:5px 5px 0 #343a20}
 body>footer{background:var(--bg);border:0;padding:36px 4%;flex-wrap:wrap}
 .footer-links{font-size:11px;color:var(--text);gap:20px}
 .footer-links a:hover{color:var(--pink)}
@@ -176,7 +178,7 @@ dialog::backdrop{backdrop-filter:blur(5px);background:#000c}
  .floating-nav{max-width:calc(100% - 30px);width:max-content;gap:0;padding:4px;bottom:calc(14px + env(safe-area-inset-bottom))}.floating-nav>a:not(.nav-home){padding:13px 12px;font-size:10px}.floating-nav button{font-size:10px;padding:12px}.floating-nav button span{margin-left:7px}
  .dialog-top{padding:12px 14px}.detail-body{padding:24px 20px}.detail-body h2{font-size:25px}.case-row h3{font-size:20px}.case-row p{font-size:14px}.contact-form-inner{padding:20px}.contact-dialog h2{font-size:clamp(23px,6.1vw,32px);letter-spacing:-1px}.form-topline{padding:12px 16px}.contact-intro{font-size:13px}.form-note{font-size:12px}.inquiry-success{padding:30px 20px}
 }
-@media(prefers-reduced-motion:reduce){.neo-emblem svg,.brand:hover{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.motion-ready main .motion-item{opacity:1!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){html:not([data-motion="full"]) .neo-emblem svg,html:not([data-motion="full"]) .brand:hover{animation:none}html:not([data-motion="full"]) *,html:not([data-motion="full"]) *::before,html:not([data-motion="full"]) *::after{scroll-behavior:auto!important;transition:none!important}.motion-ready:not([data-motion="full"]) main .motion-item{opacity:1!important;transform:none!important;translate:none!important}}
 /* Keep inline icons independent from the large hero illustration. */
 .neo-art .ui-icon{width:1em;height:1em;animation:none;display:inline-block;vertical-align:middle;flex-shrink:0}
 .neo-sticker-label,.neo-sticker-bottom{flex-shrink:0}
